@@ -1,1 +1,1 @@
-# My_Python_Django
+# Learning Python

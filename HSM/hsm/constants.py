@@ -1,1 +1,0 @@
-SECRETORY_GROUP = 'Secretory'
